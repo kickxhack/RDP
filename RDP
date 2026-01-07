@@ -36,7 +36,6 @@ clear
 # Epic Mahim Network Header
 echo -e "${NEON_BLUE}"
 cat << "EOF"
- ___      ___       __       __    __   __     ___      ___ 
 
                      
                     Original Creator: J0o
@@ -77,7 +76,6 @@ main_menu() {
     clear
     echo -e "${NEON_BLUE}"
     cat << "EOF"
- ___      ___       __       __    __   __     ___      ___ 
 
 
                     Original Creator: J0o
@@ -107,7 +105,7 @@ while true; do
             clear
             echo -e "${NEON_BLUE}"
             cat << "EOF"
- ___      ___       __       __    __   __     ___      ___ 
+
 
 
                     Original Creator: J0o
@@ -169,12 +167,12 @@ EOF
 EOF
 
                 success "IDX Tool Setup Complete!"
-                echo -e "\n${GLOW}${BOLD}Location:${RESET} ${WHITE}~/vps123/.idx${RESET}"
+                echo -e "\n${GLOW}${BOLD}Location:${RESET} ${WHITE}~/RDP/.idx${RESET}"
                 echo -e "${GLOW}${BOLD}Channel:${RESET}  ${WHITE}Nix Stable 24.05${RESET}"
                 echo -e "${GLOW}${BOLD}Tools:${RESET}    ${WHITE}Flutter, Dart, QEMU, Git, SSH${RESET}\n"
             else
                 warning "IDX environment already exists!"
-                echo -e "   Path: ${WHITE}~/vps123/.idx${RESET}\n"
+                echo -e "   Path: ${WHITE}~/RDP/.idx${RESET}\n"
             fi
 
             echo -e "${NEON_BLUE}══════════════════════════════════════════════════════════${RESET}"
@@ -196,7 +194,7 @@ EOF
 
             print_box_header "IDX VPS MAKER" "$NEON_PURPLE"
 
-            progress "Launching Mahim Network Cloud VM Manager..."
+            progress "Launching J0o Network Cloud VM Manager..."
             echo -e "\n${CYAN}Streaming the latest version from GitHub...${RESET}\n"
 
             if command -v curl >/dev/null 2>&1; then
@@ -231,7 +229,7 @@ EOF
             echo -e "\n${WHITE}${BOLD}   Thank you for using Mahim Network Console!${RESET}"
             echo -e "${YELLOW}${BOLD}           Made with ❤️ by J0o${RESET}\n"
 
-            echo -e "${NEON_GREEN}${BOLD}Original Creator: MahimOp${RESET}"
+            echo -e "${NEON_GREEN}${BOLD}Original Creator: J0o${RESET}"
             echo -e "${DIM}YouTube: -${RESET}"
             echo -e "${DIM}Discord: -${RESET}\n"
 
